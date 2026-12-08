@@ -1,0 +1,2 @@
+html[data-theme="light"] {--paper:#F8F6F0;--white:#FFFFFF;--surface:#F1EEE6;--line:#E8E4D9;--ink:#1A1A2E;--muted:#6B6B80;--accent:#FFC857;--xp:#FFC857;--bytes:#E95DFF;--success:#45E0C1;--error:#B84444;color-scheme:light;}
+html[data-theme="dark"] {--paper:#11152A;--white:#20264A;--surface:#2A3158;--line:#2D3355;--ink:#FFF4D6;--muted:#A7ABC0;--accent:#FFC857;--xp:#FFC857;--bytes:#E95DFF;--success:#45E0C1;--error:#E97979;color-scheme:dark;}
